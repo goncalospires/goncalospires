@@ -1,9 +1,7 @@
 ## 👨🏽‍💻 About Me
-<div align="center">
+<div align="left">
   <p>
     <a href="https://github.com/goncalospires"><img alt="Profile Views" src="https://komarev.com/ghpvc/?username=goncalospires&label=Profile%20views&color=0e75b6&style=flat" /></a>
-    <a href="https://github.com/**MiguellMagalhaes**?tab=followers"><img alt="GitHub Followers" src="https://img.shields.io/github/followers/goncalospires?label=Follow&style=social" /></a>
-    <a href="https://github.com/goncalospires"><img alt="Last Profile Update" src="https://img.shields.io/github/last-commit/goncalospires/goncalospires?label=Profile%20updated" /></a>
     <a href="https://github.com/goncalospires"><img alt="Total Visitors" src="https://visitor-badge.laobi.icu/badge?page_id=goncalospires.goncalospires&left_text=Visitors" /></a>
   </p>
 </div>
@@ -81,6 +79,6 @@ Here are some of the technologies, databases, and tools I use across academic, p
 Whether you want to discuss cybersecurity, software development or just say hi, feel free to reach out:
 <div align="left">
   <p>
-      <a href="mailto:goncalosantospires11@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-goncalosantospires11%40gmail.com-0b6efd?style=flat&logo=gmail&logoColor=white" /></a>
+	  <a href="mailto:goncalosantospires11@gmail.com">goncalosantospires11@gmail.com</a>
   </p>
 </div>
